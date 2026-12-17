@@ -3,7 +3,7 @@
 
 package:
   name: r-reactable
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 6bdd74fb37561de32500f7e855003ced9533f4e61f4026752c204f430c10cd36
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
